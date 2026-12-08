@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía para el examen final de Derecho Administrativo peruano, con cinco temas, tarjetas de memoria, casos prácticos y un simulacro de 35 preguntas.">
+  <meta name="theme-color" content="#792f44">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Derecho Administrativo · Guía para el final">
+  <meta property="og:description" content="Estudia con apuntes, tarjetas, casos y un simulacro de 35 preguntas.">
+  <meta property="og:url" content="https://yordigg.github.io/derecho-administrativo-final/">
+  <meta property="og:image" content="https://yordigg.github.io/derecho-administrativo-final/portada-compartir.jpg">
+  <title>Derecho Administrativo · Guía para el final</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="contenido.js" defer></script>
+  <script src="preguntas.js" defer></script>
+  <script src="estudio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="topbar" id="inicio">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">⚖</span><span>Derecho Administrativo</span></a>
+      <nav aria-label="Secciones de estudio">
+        <a href="#temario">Temario</a>
+        <a href="#tarjetas">Tarjetas</a>
+        <a href="#casos">Casos</a>
+        <a class="nav-exam" href="#simulacro">Simulacro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Guía para el examen final</p>
+        <h1 id="hero-title">Derecho<br><em>Administrativo</em></h1>
+        <p>Estudia los cinco temas del curso, practica con casos peruanos y pon a prueba lo que recuerdas antes del examen.</p>
+        <div class="actions">
+          <a class="button primary" href="#temario">Empezar a estudiar</a>
+          <a class="button outline" href="#simulacro">Ir al simulacro</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="portada.webp" alt="Balanza de latón sobre libros de derecho junto a una columna de piedra" width="1080" height="720" fetchpriority="high">
+        <figcaption>Derecho público peruano</figcaption>
+      </figure>
+    </section>
+
+    <div class="stats wrap" aria-label="Contenido de la guía">
+      <a href="#temario"><strong>5</strong><span>temas explicados</span></a>
+      <a href="#tarjetas"><strong>25</strong><span>tarjetas de memoria</span></a>
+      <a href="#casos"><strong>6</strong><span>casos de desarrollo</span></a>
+      <a href="#simulacro"><strong>35</strong><span>preguntas de simulacro</span></a>
+    </div>
+
+    <section id="temario" class="section wrap" aria-labelledby="guide-title">
+      <div class="section-heading">
+        <div><h2 id="guide-title">Temario</h2><p>Estudia cada tema y practica las distinciones que suelen aparecer en los casos.</p></div>
+        <div class="completion"><output id="topic-count" aria-live="polite">0 de 5 temas estudiados</output><progress id="topic-progress" max="5" value="0" aria-label="Temas estudiados"></progress></div>
+      </div>
+      <div class="guide-layout">
+        <nav id="topic-list" class="topic-list" aria-label="Elegir tema"></nav>
+        <article id="topic-article" class="lesson card" tabindex="-1" aria-labelledby="lesson-title"></article>
+      </div>
+      <noscript><p>Activa JavaScript para ver los apuntes y usar los ejercicios.</p></noscript>
+    </section>
+
+    <section id="tarjetas" class="section practice-band" aria-labelledby="flash-title">
+      <div class="wrap flash-layout">
+        <div class="practice-intro">
+          <h2 id="flash-title">Tarjetas de memoria</h2>
+          <p>Intenta responder en voz alta. Luego revela la respuesta y comprueba si recuperaste el concepto completo.</p>
+          <label class="field" for="flash-filter">Tema</label>
+          <select id="flash-filter"><option value="all">Todos los temas</option></select>
+        </div>
+        <div class="flash card">
+          <div class="quiz-top"><span id="flash-topic" class="eyebrow"></span><span id="flash-count" class="count"></span></div>
+          <h3 id="flash-question" aria-live="polite"></h3>
+          <p id="flash-answer" class="flash-answer" hidden></p>
+          <div class="actions flash-actions">
+            <button type="button" id="flash-toggle" class="button primary" aria-expanded="false" aria-controls="flash-answer">Ver respuesta</button>
+            <button type="button" id="flash-prev" class="button outline">Anterior</button>
+            <button type="button" id="flash-next" class="button outline">Siguiente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos" class="section wrap" aria-labelledby="cases-title">
+      <div class="section-heading"><div><h2 id="cases-title">Casos de desarrollo</h2><p>Responde con cuatro pasos. Identifica la figura, menciona la regla, aplícala a los hechos y cierra con una conclusión.</p></div></div>
+      <div id="case-list" class="case-grid"></div>
+    </section>
+
+    <section id="simulacro" class="section exam-band" aria-labelledby="exam-title">
+      <div class="wrap exam-layout">
+        <div class="practice-intro">
+          <h2 id="exam-title">Simulacro final</h2>
+          <p>Mezcla de teoría y casos. Recibe una explicación tras cada respuesta y repite las que fallaste.</p>
+          <p id="best-record" class="exam-record" aria-live="polite"></p>
+        </div>
+        <div id="quiz" class="quiz card" tabindex="-1"></div>
+      </div>
+    </section>
+
+    <section id="fuentes" class="section wrap sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Fuentes de estudio</h2>
+      <p>Los apuntes se basan en las sesiones sobre OECE, contrato administrativo, servicios públicos y poder de policía, y en la lectura de función pública. Cuando una diapositiva contiene datos de un régimen anterior, el tema señala qué revisar en el marco de la Ley 32069.</p>
+      <div id="source-list" class="source-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><span>Tu avance y tus respuestas escritas se guardan en este navegador.</span><a href="#inicio">Volver al inicio</a></div></footer>
+</body>
+</html>
